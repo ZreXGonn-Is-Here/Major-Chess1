@@ -11,14 +11,24 @@
 </head>
 <body data-audio-mode="lobby">
   <div class="shade"></div>
+
   <header class="topbar">
-    <a class="brand" href="index.html"><span class="brand-crown">♛</span><span>MAJOR <b>CHESS</b></span></a>
-    <nav><a class="active" href="index.html">⌂ <span>HOME</span></a><a href="#modes">♜ <span>GAME MODES</span></a><a href="#about">✦ <span>ABOUT</span></a></nav>
+    <a class="brand" href="index.html">
+      <span class="brand-crown">♛</span>
+      <span>MAJOR <b>CHESS</b></span>
+    </a>
+    <nav>
+      <a class="active" href="index.html">⌂ <span>HOME</span></a>
+      <a href="#modes">♜ <span>GAME MODES</span></a>
+      <a href="#about">✦ <span>ABOUT</span></a>
+    </nav>
   </header>
 
   <main class="lobby" id="modes">
     <section class="intro">
-      <div class="ornament"><span></span> THE KINGDOM OF STRATEGY <span></span></div>
+      <div class="ornament">
+        <span></span> THE KINGDOM OF STRATEGY <span></span>
+      </div>
       <div class="crown">♛</div>
       <h1>MAJOR <em>CHESS</em></h1>
       <p class="tagline">THINK. MOVE. CONQUER.</p>
@@ -26,6 +36,7 @@
     </section>
 
     <section class="mode-grid" aria-label="Choose game mode">
+
       <a class="mode-card online-card" href="online.html">
         <div class="mode-icon">♜</div>
         <span class="mode-kicker">CHALLENGE THE WORLD</span>
@@ -33,6 +44,7 @@
         <p>Challenge a friend from anywhere. Create a room or join with a code.</p>
         <span class="mode-action">ENTER ONLINE <b>↗</b></span>
       </a>
+
       <a class="mode-card offline-card" href="offline.html">
         <div class="mode-icon">♞</div>
         <span class="mode-kicker">TWO PLAYERS · ONE DEVICE</span>
@@ -40,17 +52,69 @@
         <p>Play face to face on the same device. No room and no online match needed.</p>
         <span class="mode-action">ENTER OFFLINE <b>↗</b></span>
       </a>
+
+      <button class="mode-card tutorial-card" id="openTutorial" type="button">
+        <div class="mode-icon">▶</div>
+        <span class="mode-kicker">LEARN THE KINGDOM</span>
+        <h2>TUTORIAL</h2>
+        <p>Learn how to play Major Chess and discover the game features.</p>
+        <span class="mode-action">WATCH TUTORIAL <b>▶</b></span>
+      </button>
+
     </section>
 
     <section class="features" id="about">
-      <div><span class="feature-symbol">♟</span><span><b>15 AVATARS</b><small>Choose your player identity</small></span></div>
+      <div>
+        <span class="feature-symbol">♟</span>
+        <span><b>15 AVATARS</b><small>Choose your player identity</small></span>
+      </div>
       <i></i>
-      <div><span class="feature-symbol">♛</span><span><b>ONE KINGDOM</b><small>Two ways to play</small></span></div>
+      <div>
+        <span class="feature-symbol">♛</span>
+        <span><b>ONE KINGDOM</b><small>Two ways to play</small></span>
+      </div>
       <i></i>
-      <div><span class="feature-symbol">♜</span><span><b>STRATEGY FIRST</b><small>Make every move count</small></span></div>
+      <div>
+        <span class="feature-symbol">♜</span>
+        <span><b>STRATEGY FIRST</b><small>Make every move count</small></span>
+      </div>
     </section>
   </main>
-  <footer>MAJOR CHESS <span>✦</span> THE KINGDOM OF STRATEGY <span>✦</span> 2026</footer>
+
+  <footer>
+    MAJOR CHESS <span>✦</span> THE KINGDOM OF STRATEGY <span>✦</span> 2026
+  </footer>
+
+  <!-- TUTORIAL VIDEO POPUP -->
+  <div class="tutorial-modal" id="tutorialModal" hidden>
+    <div class="tutorial-panel" role="dialog"
+         aria-modal="true" aria-labelledby="tutorialTitle">
+
+      <div class="tutorial-header">
+        <div>
+          <span class="tutorial-kicker">MAJOR CHESS GUIDE</span>
+          <h2 id="tutorialTitle">GAME TUTORIAL</h2>
+        </div>
+        <button class="tutorial-close" id="closeTutorial"
+                type="button" aria-label="Close tutorial">✕</button>
+      </div>
+
+      <video
+        id="tutorialVideo"
+        controls
+        playsinline
+        preload="metadata"
+      >
+        <source src="assets/video/tutorial.mp4" type="video/mp4">
+        Browser kamu tidak mendukung pemutar video.
+      </video>
+
+      <p class="tutorial-caption">
+        MASTER THE GAME. WRITE YOUR LEGACY.
+      </p>
+    </div>
+  </div>
+
   <script src="audio.js"></script>
   <script src="lobby.js"></script>
 </body>
