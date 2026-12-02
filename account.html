@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080e13">
+  <title>Major Chess — Player Account</title>
+  <link rel="stylesheet" href="account.css">
+</head>
+<body>
+  <main class="account-shell">
+    <a class="account-brand" href="index.html">♛ MAJOR <b>CHESS</b></a>
+    <section class="account-card">
+      <span class="eyebrow">PLAYER IDENTITY</span>
+      <h1 id="formTitle">Create Account</h1>
+      <p class="account-subtitle">Save your player identity and return from any device.</p>
+
+      <div id="accountForms">
+        <form id="registerForm" class="account-form">
+          <label for="registerName">PLAYER NAME</label>
+          <input id="registerName" type="text" maxlength="18" minlength="3" placeholder="Your chess name" autocomplete="nickname" required>
+          <label for="registerEmail">EMAIL</label>
+          <input id="registerEmail" type="email" placeholder="name@example.com" autocomplete="email" required>
+          <label for="registerPassword">PASSWORD</label>
+          <input id="registerPassword" type="password" minlength="6" placeholder="At least 6 characters" autocomplete="new-password" required>
+          <button class="account-primary" type="submit">CREATE ACCOUNT</button>
+        </form>
+
+        <form id="loginForm" class="account-form" hidden>
+          <label for="loginEmail">EMAIL</label>
+          <input id="loginEmail" type="email" placeholder="name@example.com" autocomplete="email" required>
+          <label for="loginPassword">PASSWORD</label>
+          <input id="loginPassword" type="password" placeholder="Your password" autocomplete="current-password" required>
+          <button class="account-primary" type="submit">LOGIN</button>
+          <button class="account-link" id="resetPassword" type="button">Forgot password?</button>
+        </form>
+      </div>
+
+      <div id="signedInPanel" hidden>
+        <div class="account-status">SIGNED IN</div>
+        <h2 id="profileName">Player</h2>
+        <p id="profileEmail" class="account-subtitle"></p>
+        <button id="logoutButton" class="account-primary" type="button">LOG OUT</button>
+      </div>
+
+      <p id="accountMessage" class="account-message" role="status"></p>
+      <div class="account-switch" id="accountSwitch">
+        <span id="switchPrompt">Already have an account?</span>
+        <button id="switchMode" type="button">Login</button>
+      </div>
+    </section>
+    <a class="back-link" href="index.html">← BACK TO MAJOR CHESS</a>
+  </main>
+  <script type="module" src="account.js"></script>
+</body>
+</html>
